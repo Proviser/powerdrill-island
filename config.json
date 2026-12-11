@@ -6,7 +6,7 @@
   "burnWindowMinutes": 30,
   "maxTasks": 6,
   "lowCreditsPct": 15,
-  "hotkey": "Ctrl+Alt+P",
+  "hotkey": "Ctrl+Alt+I",
   "hideInFullscreen": true,
   "hoverDelayMs": 120,
   "collapseDelayMs": 450

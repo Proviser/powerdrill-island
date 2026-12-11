@@ -23,13 +23,22 @@
 - 🧩 **Заполненность контекста** текущей сессии
 - ⚙️ **Активные задачи** и их текущие действия
 - 📊 **История расхода** за 7 дней и последние сессии
-- ⌨️ Горячая клавиша `Ctrl + Alt + P`, закрепление панели, иконка в трее
+- ⌨️ Горячая клавиша `Ctrl + Alt + I`, закрепление панели, иконка в трее
 - 🎬 Плавная анимация, автоскрытие в полноэкранных приложениях, автозапуск
 
 ## 📸 Скриншоты
 
-<!-- ![Island](docs/island.png) -->
-> _Добавьте скриншоты в `docs/`._
+<table>
+  <tr>
+    <td align="center" valign="top" rowspan="2"><img src="docs/panel.png" width="340" alt="Раскрытая панель"/><br/><sub>Раскрытая панель (наведение или <code>Ctrl + Alt + I</code>)</sub></td>
+    <td align="center" valign="top"><img src="docs/pill.png" width="300" alt="Свёрнутый остров"/><br/><sub>В покое: остаток кредитов</sub></td>
+  </tr>
+  <tr>
+    <td align="center" valign="top"><img src="docs/live.png" width="300" alt="Агент работает"/><br/><sub>Агент работает: пульсирующая точка</sub></td>
+  </tr>
+</table>
+
+> На скриншотах демонстрационные данные.
 
 ## 🚀 Запуск
 
@@ -41,7 +50,7 @@ cd powerdrill-island
 .\start-widget.vbs
 ```
 
-Как это работает: `collector.mjs` читает локальную базу Powerdrill (`~/.local/share/powerdrill/opencode.db`, путь можно переопределить переменной `POWERDRILL_DB`) и пишет `status.json`. `widget.ps1` отрисовывает остров на WPF.
+Как это работает: `collector.mjs` читает локальную базу Powerdrill (`~/.local/share/powerdrill/opencode.db`, папку с базой можно переопределить переменной `POWERDRILL_DB`) и пишет `status.json`. `widget.ps1` отрисовывает остров на WPF.
 
 ## ⚙️ Настройки — `config.json`
 
@@ -54,17 +63,20 @@ cd powerdrill-island
 | `burnWindowMinutes` | `30` | Окно для расчёта скорости расхода |
 | `maxTasks` | `6` | Сколько задач показывать |
 | `lowCreditsPct` | `15` | Порог предупреждения |
-| `hotkey` | `Ctrl+Alt+P` | Горячая клавиша |
+| `hotkey` | `Ctrl+Alt+I` | Горячая клавиша |
+| `hoverDelayMs` | `120` | Задержка раскрытия при наведении, мс |
+| `collapseDelayMs` | `450` | Задержка сворачивания, мс |
 | `hideInFullscreen` | `true` | Прятать в полноэкранных приложениях |
 
 ## 🗂 Структура
 
 ```
-widget/
+powerdrill-island/
 ├── widget.ps1        # главный цикл, анимация, режимы
 ├── collector.mjs     # сборщик статистики из БД
 ├── config.json       # настройки
 ├── start-widget.vbs  # тихий запуск без консоли
+├── docs/             # скриншоты
 └── lib/
     ├── native.ps1    # WinAPI: горячие клавиши, полноэкранный режим
     ├── shell.ps1     # трей, автозапуск, конфиг, коллектор

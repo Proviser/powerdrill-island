@@ -3,7 +3,7 @@ $script:cfgPath = Join-Path $script:root 'config.json'
 $script:statusPath = Join-Path $script:root 'status.json'
 $script:logPath = Join-Path $script:root 'error.log'
 $script:cfgStamp = [datetime]::MinValue
-$script:cfg = @{ dailyCredits = 1000; lowCreditsPct = 15; hotkey = 'Ctrl+Alt+P'; hideInFullscreen = $true; hoverDelayMs = 120; collapseDelayMs = 450; topOffset = 0 }
+$script:cfg = @{ dailyCredits = 1000; lowCreditsPct = 15; hotkey = 'Ctrl+Alt+I'; hideInFullscreen = $true; hoverDelayMs = 120; collapseDelayMs = 450; topOffset = 0 }
 $script:userHidden = $false
 $script:fsHidden = $false
 $script:collector = $null
