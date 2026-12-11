@@ -1,0 +1,10 @@
+# Рабочие файлы (генерируются при работе)
+status.json
+position.json
+err.txt
+*.log
+
+# OS / IDE
+Thumbs.db
+desktop.ini
+.vscode/

@@ -1,0 +1,13 @@
+{
+  "dailyCredits": 1000,
+  "monthlyCredits": 0,
+  "contextLimit": 200000,
+  "refreshSeconds": 1,
+  "burnWindowMinutes": 30,
+  "maxTasks": 6,
+  "lowCreditsPct": 15,
+  "hotkey": "Ctrl+Alt+P",
+  "hideInFullscreen": true,
+  "hoverDelayMs": 120,
+  "collapseDelayMs": 450
+}
